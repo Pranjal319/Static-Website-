@@ -1,0 +1,48 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-lg);
+}
+
+/* Utility Classes */
+.text-center {
+    text-align: center;
+}
+
+/* Print styles */
+@media print {
+    * {
+        background: white !important;
+        color: black !important;
+        box-shadow: none !important;
+    }
+    
+    .navbar,
+    .nav-toggle,
+    .project-overlay,
+    .social-links,
+    .btn {
+        display: none !important;
+    }
+    
+    .hero,
+    .page-header {
+        page-break-after: always;
+    }
+    
+    .project-card,
+    .timeline-item {
+        page-break-inside: avoid;
+    }
+}
